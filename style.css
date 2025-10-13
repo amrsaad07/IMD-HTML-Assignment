@@ -1,7 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Electrolize&display=swap');
+
+*{
+    font-family: "Electrolize", sans-serif;
+}
+
+
+body{
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  padding: 0%;
+  margin: 0%;
+  min-height: 100vh;
+}
+
 img{
   width: 500px;
 }
 
+nav{
+  display: flex;
+  flex-direction: row;
+  background-color: aqua;
+}
+
+nav ul{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-left:auto ;
+  list-style: none;
+    align-items: center;
+
+}
+
+nav ul li{
+  padding: 10px 30px 10px 10px;
+}
+
 nav ul li a{
+    color: black;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+  text-decoration: underline;
+}
+
+.logo-img{
+  width: 100px;
+  padding-left: 20px;
+}
+
+.main-header{
+  font-size: 50px;
+  text-align: center;
+  background-color: #1c58e6;
+  color: aqua;
+  margin: 0;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.left-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  background-color: #1c58e6;
+  color: aqua;
+}
+
+.left-text{
+  text-align: center;
+  width: 40%;
+  font-size: 20px;
+  padding: 10px 30px 10px 10px;
+}
+
+.left-text a{
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+  padding: 10px 10px 10px 10px;
+  text-decoration: none;
+  background-color:aqua;
+  border-radius: 40px;
+}
+
+.left-text a:hover{
+  text-decoration: underline;
+}
+
+.left-img{
+  transition: 0.5s;
+  padding: 10px 20px 20px 10px;
+  border-radius: 40px;
+}
+
+.left-img:hover{
+  transform: scale(1.5);
+}
+
+.right-container{
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-around;
+  background-color: #1c58e6;
+  color: aqua;
+}
+
+.right-text{
+  text-align: center;
+  width: 40%;
+  font-size: 20px;
+  padding: 10px 30px 10px 10px;
+}
+
+.right-text a{
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+  padding: 10px 10px 10px 10px;
+  text-decoration: none;
+  background-color:aqua;
+  border-radius: 40px;
+}
+
+.right-text a:hover{
+  text-decoration: underline;
+}
+
+.right-img{
+  transition: 0.5s;
+  padding: 10px 20px 20px 10px;
+  border-radius: 40px;
+}
+
+.right-img:hover{
+  transform: scale(1.5);
+}
+
+
+
+.interest-header{
+  text-align: center;
+  background-color: #1c58e6;
+  padding: 30px;
+  margin: 0%;
+  font-size: 50px;
+  color: aqua;
+}
+
+.fav-header{
+  text-align: center;
+  background-color: #1c58e6;
+  color:aqua;
+  margin: 0;
+}
+
+.fav{
+  display: flex;
+  flex-direction: row;
+  background-color: #1c58e6;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.fav-item{
+  text-align: center;
+  padding: 10px 10px 10px 10px;
+}
+
+.fav-item a{
+  color: aqua;
   text-decoration: none;
 }
+
+.fav-item a:hover{
+  text-decoration: underline;
+}
+
+.fav-img{
+  width: 300px;
+  height: 450px;
+  border-radius: 40px;
+  transition: 0.5s;
+}
+
+.fav-img:hover{
+  transform: scale(1.5);
+}
+
+.fav-text{
+  padding: 10px 10px 10px 10px;
+  margin: 10px 10px 10px 10px;
+}
+
+
+.footer{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding-top:10px ;
+    background-color: aqua;
+
+}
+
+.col-1{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.col-1 a{
+  text-decoration: none;
+  padding: 10px;
+  color: black;
+}
+.col-1 a:hover{
+  text-decoration: underline;
+}
+
+.col-2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.col-2 form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.col-2 input, .col-2 textarea{
+  padding: 10px 10px 10px 10px;
+}
+
+.col-2 button{
+  padding: 5px 5px 5px 5px;
+}
+
+.col-2 p{
+  padding-top: 30px;
+}
+
+.col-3{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.col-3 h3{
+  text-align: center;
+}
+
+
+
