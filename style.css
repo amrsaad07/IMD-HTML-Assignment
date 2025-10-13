@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Electrolize&display=swap');
 
+/*-------------------- GENERAL ----------------------*/
+
 *{
     font-family: "Electrolize", sans-serif;
 }
@@ -17,6 +19,9 @@ body{
 img{
   width: 500px;
 }
+
+/*-------------------- NAVBAR ----------------------*/
+
 
 nav{
   display: flex;
@@ -51,6 +56,9 @@ nav ul li a:hover{
   width: 100px;
   padding-left: 20px;
 }
+
+/*-------------------- HERO PG & MAIN CLASSES ----------------------*/
+
 
 .main-header{
   font-size: 50px;
@@ -113,7 +121,7 @@ nav ul li a:hover{
   text-align: center;
   width: 40%;
   font-size: 20px;
-  padding: 10px 30px 10px 10px;
+  padding: 10px 30px 30px 10px;
 }
 
 .right-text a{
@@ -140,6 +148,7 @@ nav ul li a:hover{
   transform: scale(1.5);
 }
 
+/*-------------------- INTERESTS PG ----------------------*/
 
 
 .interest-header{
@@ -195,6 +204,9 @@ nav ul li a:hover{
   padding: 10px 10px 10px 10px;
   margin: 10px 10px 10px 10px;
 }
+
+/*-------------------- FOOTER ----------------------*/
+
 
 
 .footer{
